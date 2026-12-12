@@ -1,6 +1,465 @@
 {
-  "last_updated": "2026-12-04T20:19:30.002843+00:00",
+  "last_updated": "2026-12-12T05:08:23.128979+00:00",
   "weeks": [
+    {
+      "week": "Week of December 07, 2026",
+      "generated": "2026-12-12T05:08:23.128979+00:00",
+      "paper_count": 28,
+      "papers": [
+        {
+          "title": "Two-week clinical reassessment improves prediction of two-month functional outcome in autoimmune GFAP astrocytopathy.",
+          "authors": "Hong Qingting, Huang Ziyuan, Xiao Yuping, Dai Wenjie, Xiao Li, Li Rui, Shu Yaqing, Chang Yanyu, Qiu Wei, Wang Yuge",
+          "journal": "Multiple sclerosis and related disorders",
+          "date": "2026-12-06",
+          "pmid": "43153773",
+          "doi": "10.1016/j.msard.2026.108132",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43153773/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP"
+          ],
+          "relevance_score": 20,
+          "summary": "BACKGROUND: Early recovery after immunotherapy is heterogeneous in autoimmune glial fibrillary acidic protein astrocytopathy (GFAP-A), and admission severity alone may not fully capture short-term prognosis. We evaluated whether two-week reassessment using the Clinical Assessment Scale for Autoimmune Encephalitis (CASE) provides incremental prognostic information for two-month functional outcome.",
+          "why_it_matters": "Relevant to recent research involving GFAP."
+        },
+        {
+          "title": "Carbon Nanodots Modulate Copper, Oxidative Stress, and Amyloid for Alzheimer's Therapy.",
+          "authors": "Yan Chaoren, Wang Yixuan, Zhao Ruobing, Zhu Zhaohong, Xiao Zhiqiang, Chen Qian, Xing Lin, Zhou Hairui, Zhang Yanfang, Peng Yuyan, Ding Shichao, Shi Jingming",
+          "journal": "ACS nano",
+          "date": "2026-12-04",
+          "pmid": "43138461",
+          "doi": "10.1021/acsnano.6c00791",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43138461/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP variants",
+            "GFAP aggregation"
+          ],
+          "relevance_score": 20,
+          "summary": "The interplay of copper (Cu2+) dyshomeostasis and amyloid-β (Aβ) toxicity induces oxidative stress (OS), triggering cuproptosis and apoptosis, which are key processes in Alzheimer's disease (AD) pathogenesis. However, current therapeutic technologies remain limited, as they lack sufficient multitarget capability and specificity to effectively address these complex pathological processes.",
+          "why_it_matters": "Relevant to GFAP variation, genetics, or potential disease-associated variants."
+        },
+        {
+          "title": "Serum neurofilament light chain as a biomarker of neuro-axonal damage and disability progression in older adults with primary progressive MS.",
+          "authors": "Klein Kranenbarg Romy A M, Blok Katelijn M, Marques Ana M, van Hasselt Yifan, van Rooij Jeroen, Asahaad Nabil, de Brabander Christiaan, Claes Franka, Hoppenbrouwers Ilse, Jafari Naghmeh, van Rooij Luuk, Samijn Johnny, Hofer Lisa, Sandgren Sofia, Kuhle Jens, Tintu Andrei N, de Beukelaar Janet, Wokke Beatrijs, Smolders Joost",
+          "journal": "Journal of neurology",
+          "date": "2026-12-09",
+          "pmid": "43158899",
+          "doi": "10.1007/s00415-026-14311-0",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158899/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP variants",
+            "Biomarker"
+          ],
+          "relevance_score": 18,
+          "summary": "INTRODUCTION: We assessed whether baseline serum neurofilament light chain (sNfL) and glial fibrillary acidic protein (sGFAP) are associated with subsequent disability progression in people with primary progressive multiple sclerosis (PPMS), and explored underlying mechanisms leveraging genetic risk variant rs10191329. METHODS: In a prospective PPMS cohort, 169 participants had 1-year and 155 also had 2-year follow-up.",
+          "why_it_matters": "Relevant to GFAP variation, genetics, or potential disease-associated variants."
+        },
+        {
+          "title": "Perivascular diffusion and white matter free water abnormalities across the Huntington disease continuum: Associations with genetic burden and astroglial activation.",
+          "authors": "Yin Jin-Hui, Duan Yun-Yun, Lu Li-Yuan, Ma Jing-Hong, Gu Wei-Hong, Yang Qing, Cao Wei-Wei, Liu Ya-Ou, Wang Yue, Huang Yue",
+          "journal": "Neurobiology of disease",
+          "date": "2026-12-07",
+          "pmid": "43148707",
+          "doi": "10.1016/j.nbd.2026.107708",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148707/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP variants"
+          ],
+          "relevance_score": 16,
+          "summary": "INTRODUCTION: Huntington disease (HD) is a monogenic neurodegenerative disorder with marked heterogeneity in biological and clinical progression. Alterations in perivascular fluid physiology, white matter extracellular water, and astroglial function may accompany neurodegeneration, but their relationships across the HD continuum remain incompletely characterized.",
+          "why_it_matters": "Relevant to GFAP variation, genetics, or potential disease-associated variants."
+        },
+        {
+          "title": "Neuromyelitis optica spectrum disorder and myelin oligodendrocyte glycoprotein antibody-associated disease: distinct biology, diagnosis, and treatment.",
+          "authors": "Anderson Derek S, Dias Veloso Vanessa, Chen John J",
+          "journal": "Current opinion in neurology",
+          "date": "2026-12-09",
+          "pmid": "43168466",
+          "doi": "10.1097/wco.0000000000001541",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168466/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP variants",
+            "Astrocytes"
+          ],
+          "relevance_score": 15,
+          "summary": "PURPOSE OF REVIEW: Neuromyelitis optica spectrum disorder (NMOSD) and myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD) share syndromes but differ in cellular target, imaging signature, relapse risk, and treatment response. Misclassification carries immediate therapeutic consequences.",
+          "why_it_matters": "Relevant to GFAP variation, genetics, or potential disease-associated variants."
+        },
+        {
+          "title": "Blood biomarkers of neurodegenerative disease and astrocyte activation, but not inflammatory cytokines, are altered in dementia with Lewy bodies compared to age-matched controls.",
+          "authors": "Loveland Paula Marie, Chin Kai Sin, Yu Jenny Jia, Ford Andrew Hugh, Bhalala Oneil Girish, Holper Sarah, Churilov Leonid, Yassi Nawaf, Watson Rosie",
+          "journal": "Neurobiology of aging",
+          "date": "2026-11-30",
+          "pmid": "43148368",
+          "doi": "10.1016/j.neurobiolaging.2026.11.004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148368/",
+          "source": "PubMed",
+          "topics": [
+            "Astrocytes",
+            "Biomarker"
+          ],
+          "relevance_score": 13,
+          "summary": "Blood biomarkers of neurodegeneration, Alzheimer's disease (AD) co-pathology and neuroinflammation are approaching clinical translation for dementia, however utility in patients with dementia with Lewy bodies (DLB) is not established. We aimed to describe differences in these biomarkers between participants with probable DLB and cognitively normal controls (age and sex-matched).",
+          "why_it_matters": "Relevant to GFAP-associated astrocyte biology."
+        },
+        {
+          "title": "Longitudinal Changes in Dried Plasma Spot Biomarkers and SCAT5 Outcomes Across a Competitive Season in Elite Ice Hockey Players.",
+          "authors": "Swarén Mikael, Vávra Jakub, Huber Hanna, Simrén Joel, Ashton Nicholas J, Montoliu-Gaya Laia, Zetterberg Henrik",
+          "journal": "Sports medicine - open",
+          "date": "2026-12-09",
+          "pmid": "43158951",
+          "doi": "10.1186/s40798-026-01176-w",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158951/",
+          "source": "PubMed",
+          "topics": [
+            "Biomarker"
+          ],
+          "relevance_score": 10,
+          "summary": "BACKGROUND: Elite ice hockey players are repeatedly exposed to concussive and subconcussive head impacts during training and competition. Blood-based biomarkers may provide objective information about subtle neurobiological changes not detected by standard clinical assessments.",
+          "why_it_matters": "Relevant to GFAP as a neurological biomarker."
+        },
+        {
+          "title": "Blood biomarkers for computed tomography decision-making in adults with mild traumatic brain injury: a systematic review and meta-analysis of diagnostic accuracy studies.",
+          "authors": "Yang Li Jin, Ahl Eric, Bondesson Elisabeth, Wikström Erik, Sandqvist Karin, Oredsson Sven, Becker Charlotte, Undén Johan, Lundager Forberg Jakob",
+          "journal": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+          "date": "2026-12-07",
+          "pmid": "43167790",
+          "doi": "10.1186/s13049-026-01734-x",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43167790/",
+          "source": "PubMed",
+          "topics": [
+            "Biomarker"
+          ],
+          "relevance_score": 10,
+          "summary": "BACKGROUND: Blood-based biomarkers may help reduce unnecessary computed tomography (CT) imaging in adults with mild traumatic brain injury (mTBI), but their comparative diagnostic performance and safety implications remain uncertain. OBJECTIVE: To evaluate whether S100 calcium-binding protein B (S100B), glial fibrillary acidic protein (GFAP), ubiquitin C-terminal hydrolase L1 (UCH-L1), neurofilament light (NF-L), or the combination of GFAP and UCH-L1 can predict trauma-related intracranial CT findings in adults with mTBI presenting to emergency care within 24 hours of injury.",
+          "why_it_matters": "Relevant to GFAP as a neurological biomarker."
+        },
+        {
+          "title": "Proteomic Signatures of Ischemic and Hemorrhagic Stroke: A PRIDE-Based Narrative Review toward Candidate Molecular Stratification.",
+          "authors": "Castro-Chaves Paulo, Pintalhão Mariana, Vitorino Rui",
+          "journal": "Journal of proteome research",
+          "date": "2026 Dec 04",
+          "pmid": "43124694",
+          "doi": "10.1021/acs.jproteome.6c00271",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43124694/",
+          "source": "PubMed",
+          "topics": [
+            "Biomarker"
+          ],
+          "relevance_score": 10,
+          "summary": "This PRIDE-based narrative paper synthesizes existing proteomic studies of ischemic and hemorrhagic stroke to identify recurrent molecular signatures and discuss their translational relevance. Current acute stroke workflows rely primarily on neuroimaging to distinguish ischemic from hemorrhagic stroke, yet circulating protein signatures may provide complementary biological information on vascular injury, blood-brain barrier disruption, thromboinflammation, and central nervous system damage.",
+          "why_it_matters": "Relevant to GFAP as a neurological biomarker."
+        },
+        {
+          "title": "Laminar pattern disruption in fetal incipient polymicrogyria: insights from post-mortem magnetic resonance imaging and neuropathological correlation.",
+          "authors": "Izzo Giana, Tortora Mario, Toto Valentina, Lanna Mariano, Doneda Chiara, Arrigoni Filippo, Tortora Fabio, Parazzini Cecilia, Righini Andrea",
+          "journal": "Pediatric radiology",
+          "date": "2026-09-05",
+          "pmid": "42700236",
+          "doi": "10.1007/s00247-026-06770-4",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42700236/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP variants"
+          ],
+          "relevance_score": 9,
+          "summary": "BACKGROUND: Polymicrogyria is a heterogeneous cortical malformation resulting from disruption of multiple processes of cortical development, either genetically determined or acquired. OBJECTIVE: To characterize early imaging and histopathological features of incipient polymicrogyria in fetuses at early gestational age and correlate radiological patterns with underlying etiopathogenic mechanisms.",
+          "why_it_matters": "Relevant to GFAP variation, genetics, or potential disease-associated variants."
+        },
+        {
+          "title": "Moxonidine mitigates valproic acid-induced autistic phenotypes through I1 and α2 receptors interactions with canonical TGF-β1/BMP-2 and non-canonical BMP-2/LIMK1/cofilin signaling pathways.",
+          "authors": "Hussein Asmaa, Gendy Abdallah M, Abdelghany Tarek M, El-Tanbouly Dalia M, El-Yamany Mohammed F, Mohamed Ahmed F",
+          "journal": "Neuropharmacology",
+          "date": "2026-12-08",
+          "pmid": "43154430",
+          "doi": "10.1016/j.neuropharm.2026.111306",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43154430/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP"
+          ],
+          "relevance_score": 8,
+          "summary": "Autism spectrum disorder (ASD) is a complex neurodevelopmental deficit associated with impaired social communication and restricted/repetitive behavioral patterns. The current work investigated the neuroprotective impact of moxonidine (MOX), a centrally acting drug with preferential I1-imidazoline receptor affinity and weaker α2-adrenergic activity, in a prenatal exposure to valproic acid (VPA)-induced model of ASD-like phenotype.",
+          "why_it_matters": "Relevant to recent research involving GFAP."
+        },
+        {
+          "title": "Depletion of astrocyte inflammatory pathway in the arcuate nucleus of the hypothalamus is sufficient to prevent diet-induced metabolic alterations in polygenically obesity-prone rats.",
+          "authors": "Bouchat Anaïs, Papini Luca, Schläpfer Janine, Kulka Patricia, Le Foll Christelle",
+          "journal": "Metabolism: clinical and experimental",
+          "date": "2026-12-11",
+          "pmid": "43172546",
+          "doi": "10.1016/j.metabol.2026.156884",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43172546/",
+          "source": "PubMed",
+          "topics": [
+            "Astrocytes"
+          ],
+          "relevance_score": 7,
+          "summary": "Selectively bred diet-induced obesity-prone (DIO-P) rats have defective nutrient sensing prior to obesity onset. We hypothesized that glial inflammation in the arcuate nucleus (ARC) impairs hypothalamic responses to dietary clues, thereby promoting obesity development in genetically susceptible animals.",
+          "why_it_matters": "Relevant to GFAP-associated astrocyte biology."
+        },
+        {
+          "title": "Ursolic acid attenuates PTSD-like behaviors and alters amygdalar TNF and IFN-γ signaling in mice subjected to single prolonged stress.",
+          "authors": "Kong Chang Hyeon, Woo Changsu, Byun Seung Hyun, Park Se Jin, Jung Seo Yun, Shin Ki Soon, Ryu Jong Hoon",
+          "journal": "Life sciences",
+          "date": "2026-12-10",
+          "pmid": "43166593",
+          "doi": "10.1016/j.lfs.2026.124838",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43166593/",
+          "source": "PubMed",
+          "topics": [
+            "Astrocytes"
+          ],
+          "relevance_score": 7,
+          "summary": "Post-traumatic stress disorder (PTSD) is a trauma-induced psychiatric disorder whose onset and severity are increasingly linked to neuroinflammation. Existing PTSD therapies are limited in efficacy and carry substantial adverse effects, underscoring the need for treatments with novel mechanisms.",
+          "why_it_matters": "Relevant to GFAP-associated astrocyte biology."
+        },
+        {
+          "title": "Evidence for the Transient Presence of Atypical Astrocytes in Mice Following a Single, Closed-Head Mild Traumatic Brain Injury.",
+          "authors": "Blackman Jesse B, Krauss Rebecca, Quiñones Sadi, Noel Keïla F, Tirja Panorea, Sommer Mary E, Muñoz-Ballester Carmen, Noubary Farzad, Armbruster Moritz, Robel Stefanie, Anderson Trent, Dulla Chris G",
+          "journal": "Journal of neurotrauma",
+          "date": "2026-12-06",
+          "pmid": "43145534",
+          "doi": "10.1177/08977151261509944",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43145534/",
+          "source": "PubMed",
+          "topics": [
+            "Astrocytes"
+          ],
+          "relevance_score": 7,
+          "summary": "Mild traumatic brain injury (mTBI) affects roughly 42 million people each year; causes a variety of physical, behavioral, and cognitive symptoms; and increases the risk for developing neurological disorders, including post-traumatic headache and Alzheimer's disease. Multiple molecular and cellular changes occur following mTBI; here, we focus on astrocytes-cells that respond to brain injury and are critical for maintaining neuronal and circuit homeostasis.",
+          "why_it_matters": "Relevant to GFAP-associated astrocyte biology."
+        },
+        {
+          "title": "Simulated spaceflight induces persistent immune and gut dysregulation, neuroinflammation, axonal injury, and behavioral deficits.",
+          "authors": "Burke Marissa, Kara Göknur, Holcomb Morgan, Mason Christopher E, Villapol Sonia",
+          "journal": "Brain, behavior, and immunity",
+          "date": "2026-12-06",
+          "pmid": "43144768",
+          "doi": "10.1016/j.bbi.2026.107325",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43144768/",
+          "source": "PubMed",
+          "topics": [
+            "Astrocytes"
+          ],
+          "relevance_score": 7,
+          "summary": "Spaceflight exposes astronauts to several physiological stressors that can affect the brain, immune system, and gastrointestinal tract, but how these systems respond simultaneously remains unclear. We used a ground-based model combining hindlimb unloading (HU) with low-dose ionizing radiation (IR; 50 or 100 cGy) to quantify gut and brain pathology, peripheral immune phenotypes, and behavioral performance in male and female C57BL/6 mice.",
+          "why_it_matters": "Relevant to GFAP-associated astrocyte biology."
+        },
+        {
+          "title": "The association between neurofilament light chain levels and paramagnetic rim lesions in multiple sclerosis patients: a systematic review.",
+          "authors": "Lioliou Freideriki, Psatha Evlampia, Tseriotis Vasilis Spyridon, Heliopoulos Ioannis",
+          "journal": "Acta neurologica Belgica",
+          "date": "2026-12-11",
+          "pmid": "43171058",
+          "doi": "10.1007/s13760-026-03264-w",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43171058/",
+          "source": "PubMed",
+          "topics": [
+            "Biomarker"
+          ],
+          "relevance_score": 6,
+          "summary": "BACKGROUND: Paramagnetic rim lesions (PRL) and Neurofilament light chains (NfL) in multiple sclerosis (MS) patients have emerged as important clinical and research biomarkers related to progression, the main pathological mechanism associated with disability accumulation. The main objective of this systematic review is to establish an association between a high number of PRL and increased levels of serum (or CSF) NfL.",
+          "why_it_matters": "Relevant to GFAP as a neurological biomarker."
+        },
+        {
+          "title": "Acute Serum Estradiol Associations with Global Outcomes, Mortality, and Non-Neurological Organ Dysfunction after Severe Traumatic Brain Injury: A Multisite Validation Study.",
+          "authors": "Maczuzak John M, Pradeep Reddy Vishruth, McQuillan Leah E, Sjobeck Gustav R, Tsetsou Spyridoula, Darwin Jessa, Williamson John B, Lamb Damon G, Wang Kevin K W, Rubenstein Richard, Barton David J, Carlson Jenna C, Robertson Claudia S, Wagner Amy K",
+          "journal": "Journal of neurotrauma",
+          "date": "2026-12-06",
+          "pmid": "43145538",
+          "doi": "10.1177/08977151261508322",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43145538/",
+          "source": "PubMed",
+          "topics": [
+            "Biomarker"
+          ],
+          "relevance_score": 6,
+          "summary": "Prior work suggests that severe traumatic brain injury (sTBI) acutely disrupts hypothalamic-pituitary-gonadal function and activates extragonadal aromatization pathways, resulting in elevated estradiol (E2) production and adversely affecting mortality and global outcome. Here, we evaluated early post-injury E2 levels and longitudinal hormone trajectories in two sTBI cohorts (University of Pittsburgh [PITT, N = 235 participants; n = 786 samples] and Baylor College of Medicine [BCM, N = 99 participants; n = 479 samples]).",
+          "why_it_matters": "Relevant to GFAP as a neurological biomarker."
+        },
+        {
+          "title": "Longitudinal changes in tau burden and brain function during lecanemab treatment in Alzheimer's disease: a multimodal PET and rs-fMRI study.",
+          "authors": "Rong Lu, Lian Tenghong, Li Jing, Li Jinghui, Luo Dongmei, Li Xudong, Chen Qidong, Liu Yaou, Ai Lin, Shen Miaoxin, Qiao Zhen, Qi Jing, Zhang Fan, Liu Zhan, Meng Yao, Yue Hao, Zheng Zijing, Liu Yingdi, Zhang Wei",
+          "journal": "Journal of neurology",
+          "date": "2026-12-05",
+          "pmid": "43142461",
+          "doi": "10.1007/s00415-026-14191-4",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43142461/",
+          "source": "PubMed",
+          "topics": [
+            "Biomarker"
+          ],
+          "relevance_score": 6,
+          "summary": "BACKGROUND: While lecanemab, an anti-amyloid-β (Aβ) monoclonal antibody, slows clinical progression in Alzheimer's disease (AD), its longitudinal effects on tau burden and intrinsic brain activity remain unclear. METHODS: This prospective, single-center study included 81 AD patients (77 with early-stage and 4 with advanced-stage disease) from a naturalistic Chinese cohort treated with lecanemab for 6 months.",
+          "why_it_matters": "Relevant to GFAP as a neurological biomarker."
+        },
+        {
+          "title": "Diagnostic Performance of a Plasma Biomarker Panel for Alzheimer's Disease and Other Dementias in a Large Chinese Cohort.",
+          "authors": "Zhao Zhao, Zhang Yuna, Zhang Xinyi, Liu Chang, Cheng Qiansheng, Chen Yuan, Cai Hao, Zhao Shengnan, Chen Xi, Wang Yan, Zhang Miao, Zhou Yuying, Le Weidong, Li Pan",
+          "journal": "MedComm",
+          "date": "2026-12-03",
+          "pmid": "43140876",
+          "doi": "10.1002/mco2.71175",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140876/",
+          "source": "PubMed",
+          "topics": [
+            "Biomarker"
+          ],
+          "relevance_score": 6,
+          "summary": "Despite the rapid development of blood-based biomarker assays for Alzheimer's disease (AD), validation for clinical use is largely lacking. This study therefore aimed to evaluate six plasma biomarkers for diagnosing AD and other dementias in a large Chinese cohort.",
+          "why_it_matters": "Relevant to GFAP as a neurological biomarker."
+        },
+        {
+          "title": "SHH‑engineered ectomesenchymal stem cells enhance neuronal differentiation‑associated phenotypes of neural stem cells with a Cx43‑dependent component in vitro.",
+          "authors": "Bi Shiqi, Sun Taicun, Yin Chaoyun",
+          "journal": "Molecular medicine reports",
+          "date": "2026-12-11",
+          "pmid": "43170160",
+          "doi": "10.3892/mmr.2026.14093",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43170160/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP"
+          ],
+          "relevance_score": 5,
+          "summary": "Spinal cord injury (SCI) is associated with extensive neuronal loss and a complex microenvironment that limits neural regeneration. Nasal ectomesenchymal stem cells (EMSCs) can modulate neural stem cell (NSC) fate through direct contact and paracrine/extracellular‑matrix signals.",
+          "why_it_matters": "Relevant to recent research involving GFAP."
+        },
+        {
+          "title": "Validation of commercial antibodies to mammalian structural antigens in fish: a scoping review and practical recommendations.",
+          "authors": "Sumon Tofael Ahmed, Orioles Massimo, Sumon Md Afsar Ahmed, Galeotti Marco, Volpatti Donatella",
+          "journal": "Fish & shellfish immunology",
+          "date": "2026-12-09",
+          "pmid": "43160581",
+          "doi": "10.1016/j.fsi.2026.111874",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43160581/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP"
+          ],
+          "relevance_score": 5,
+          "summary": "Commercially available mammalian antibodies are widely used in teleost anatomy, pathology and immunology to localize structural proteins, yet their cross-reactivity is rarely established before use, raising concerns about specificity, reproducibility and the biological validity of the resulting interpretations. Following PRISMA-ScR guidance, we searched Scopus, ScienceDirect and Google Scholar for English-language studies published between 2001 and 2025 that applied commercial antibodies against cytokeratin, vimentin, desmin, glial fibrillary acidic protein (GFAP), S-100 or E-cadherin in teleosts.",
+          "why_it_matters": "Relevant to recent research involving GFAP."
+        },
+        {
+          "title": "Cellular target of GABAergic general anesthetics in the mesopontine tegmentum (MPTA).",
+          "authors": "Vaso Kristina, Minert Anne, Baron Mark, Friedmann Yael, Morein Roza, Fishman Yelena, Moses Eitan, Franek Roman, Harel Itamar, Devor Marshall",
+          "journal": "Neuroscience",
+          "date": "2026-12-11",
+          "pmid": "43172574",
+          "doi": "10.1016/j.neuroscience.2026.12.014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43172574/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP"
+          ],
+          "relevance_score": 4,
+          "summary": "The brainstem mesopontine tegmental anesthesia area (MPTA) is a nodal point in circuitry that mediates transitioning between wakefulness and unconsciousness in the presence of GABAergic anesthetic agents. Exposing this locus to wide-spectrum of GABAA-Receptor (GABAA-R) agonists by microinjection induces anesthesia, while cell-selective MPTA lesions render rats relatively insensitive to GABAergic anesthetics delivered systemically.",
+          "why_it_matters": "Relevant to recent research involving GFAP."
+        },
+        {
+          "title": "Safflower yellow alleviates LPS-induced inflammatory response and improves cognitive impairment: Roles of Cx43-dependent pathways and TLR4/NF-κB signaling.",
+          "authors": "Wang Yaru, Xin Beibei, Wang Yanyou, Zeng Jie, Chen Haoran, Yang Ziyue, Liu Xiuming, Li Huifang, Hu Yanli",
+          "journal": "Experimental neurology",
+          "date": "2026-12-10",
+          "pmid": "43166788",
+          "doi": "10.1016/j.expneurol.2026.116163",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43166788/",
+          "source": "PubMed",
+          "topics": [
+            "Astrocytes"
+          ],
+          "relevance_score": 4,
+          "summary": "Neuroinflammation mediated by glial cells is an important contributor to the progression of Alzheimer's disease(AD). Connexin 43 (Cx43) is mainly expressed in astrocytes of the central nervous system and is related to neuroinflammation.",
+          "why_it_matters": "Relevant to GFAP-associated astrocyte biology."
+        },
+        {
+          "title": "TUBA1A::GLI1 and NCOR2::GLI1 Fusions Characterize a Distinctive S100/SOX10-Expressing Subset in the Spectrum of GLI1-Rearranged Epithelioid Mesenchymal Neoplasms.",
+          "authors": "Agaimy Abbas, Ali Rola H, Dehner Carina A, Sipos Bence, Stoehr Robert, Schliep Stefan, Michal Michael, Hornick Jason L, Papke David J",
+          "journal": "The American journal of surgical pathology",
+          "date": "2026-12-10",
+          "pmid": "43162033",
+          "doi": "10.1097/pas.0000000000002661",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162033/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP"
+          ],
+          "relevance_score": 4,
+          "summary": "GLI1-altered neoplasms represent an emerging class of mostly low-grade epithelioid or spindled mesenchymal neoplasms harboring either GLI1 fusions or amplification. While S100 expression may occur in GLI1-altered tumors, SOX10 expression was reported only in a few recent single cases.",
+          "why_it_matters": "Relevant to recent research involving GFAP."
+        },
+        {
+          "title": "The NFATc1-Efhd2-NF-κB Axis Contributes to High Glucose-Induced Dysfunction of Retinal Müller Cells.",
+          "authors": "Han Ning, Yu Na, Zhang Xuefeng, Yu Li",
+          "journal": "Human gene therapy",
+          "date": "2026-12-09",
+          "pmid": "43158062",
+          "doi": "10.1177/10430342261513662",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158062/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP"
+          ],
+          "relevance_score": 4,
+          "summary": "Diabetic retinopathy (DR) is a leading cause of vision loss, driven in part by chronic inflammation and Müller cell dysfunction. In this study, we investigated the role of EF-hand domain family member D2 (Efhd2) in diabetic retinal injury and high glucose (HG)-induced Müller cell dysfunction.",
+          "why_it_matters": "Relevant to recent research involving GFAP."
+        },
+        {
+          "title": "Molecular signatures of stress susceptibility and resilience identified by transcriptomic analysis and experimental validation.",
+          "authors": "Zheng Hao, Zhong Zilong, Chen Dantong, Yan Mengmeng, Liu Lifen, Wu Lanxia, Yang Kui, Gao Yuan, Zhou Jiajian, Song Chao, Yuan Meng, Li Min, Liu Shuxin, Liu Jianting, Wang Yijie, Zhang Jian, Sun Hongwei, Nie Jiwei, Sun Lin",
+          "journal": "European journal of psychotraumatology",
+          "date": "2026-12-08",
+          "pmid": "43152849",
+          "doi": "10.1080/20008066.2026.2765430",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43152849/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP"
+          ],
+          "relevance_score": 4,
+          "summary": "Background: Chronic psychosocial stress induces divergent behavioural phenotypes, including stress susceptibility and resilience. Identifying the genes and signalling pathways mediating stress adaptation is required to understand affective vulnerability.",
+          "why_it_matters": "Relevant to recent research involving GFAP."
+        },
+        {
+          "title": "Engineered Extracellular Vesicles for Traumatic Brain Injury: A Systematic Review and Meta-Analysis of Preclinical Studies.",
+          "authors": "LePage Taylor H, Ivey Paisli S, West Franklin D",
+          "journal": "Journal of extracellular biology",
+          "date": "2026-12-07",
+          "pmid": "43156388",
+          "doi": "10.1002/jex2.70214",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43156388/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP"
+          ],
+          "relevance_score": 4,
+          "summary": "Engineering extracellular vesicles (EVs) has emerged as a promising strategy to enhance the therapeutic potential of EVs to treat traumatic brain injury (TBI) by modifying cargo, biological activity and tissue targeting. Whether engineering confers benefit over natural EVs has not been systematically evaluated.",
+          "why_it_matters": "Relevant to recent research involving GFAP."
+        },
+        {
+          "title": "The Short-Chain Fatty Acid Butyrate Attenuates Brain Inflammation and Prevents Memory Impairment Caused by Amyloid-β Oligomers.",
+          "authors": "Frozza Rudimar L, Galvani Rômulo Gonçalves Agostinho, Augusto Camila Anastacia Monteiro Ferraz, Silva Ygor Parladore, Santos Áquila Rodrigues Costa, de Holanda Barroso Juliana, de Souza Martins Raquel, Ferreira Sergio T, De Felice Fernanda G, Bonomo Adriana, Bernardi Andressa",
+          "journal": "Neurochemical research",
+          "date": "2026-12-07",
+          "pmid": "43147364",
+          "doi": "10.1007/s11064-026-04976-4",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43147364/",
+          "source": "PubMed",
+          "topics": [
+            "GFAP"
+          ],
+          "relevance_score": 4,
+          "summary": "Alzheimer's disease (AD) is a neurodegenerative disorder characterized by progressive cognitive decline and multifaceted neuropathological features, including abnormal brain deposition of the amyloid-β (Aβ) peptide, neurofibrillary tangles, and neuroinflammation. Considering the rapidly increasing global burden of AD, identifying novel approaches to prevent or treat AD is urgent.",
+          "why_it_matters": "Relevant to recent research involving GFAP."
+        }
+      ]
+    },
     {
       "week": "Week of November 30, 2026",
       "generated": "2026-12-04T20:19:30.002843+00:00",
